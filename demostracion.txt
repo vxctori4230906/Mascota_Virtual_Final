@@ -1,0 +1,300 @@
+
+============================
+       NUEVA PARTIDA
+============================
+Escribe tu nombre: Nombre de tu mascota: 
+=== BIENVENIDO A MASCOTA VIRTUAL ===
+Hola, Ana!
+Cuida a Max durante 20 turnos.
+
+--- ESTADO DE MAX ---
+Hambre:    [#####-----] 50/100
+Energia:   [##########] 100/100
+Felicidad: [#####-----] 50/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 1/20
+Monedas disponibles: 100
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: Max tiene buena salud.
+
+--- ESTADO DE MAX ---
+Hambre:    [#####-----] 50/100
+Energia:   [##########] 100/100
+Felicidad: [#####-----] 50/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 1/20
+Monedas disponibles: 100
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: Max no necesita descansar todavia.
+
+--- ESTADO DE MAX ---
+Hambre:    [#####-----] 50/100
+Energia:   [##########] 100/100
+Felicidad: [#####-----] 50/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 1/20
+Monedas disponibles: 100
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: Opcion incorrecta. Intenta nuevamente.
+
+--- ESTADO DE MAX ---
+Hambre:    [#####-----] 50/100
+Energia:   [##########] 100/100
+Felicidad: [#####-----] 50/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 1/20
+Monedas disponibles: 100
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: 
+--- HISTORIAL ---
+Todavia no realizaste ninguna accion.
+
+--- ESTADO DE MAX ---
+Hambre:    [#####-----] 50/100
+Energia:   [##########] 100/100
+Felicidad: [#####-----] 50/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 1/20
+Monedas disponibles: 100
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: Ana, has ganado 30 monedas.
+
+--- ESTADO DE MAX ---
+Hambre:    [#####-----] 55/100
+Energia:   [#########-] 95/100
+Felicidad: [####------] 45/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 2/20
+Monedas disponibles: 130
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: Max ha comido.
+
+--- ESTADO DE MAX ---
+Hambre:    [####------] 40/100
+Energia:   [#########-] 90/100
+Felicidad: [####------] 40/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 3/20
+Monedas disponibles: 110
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: Max se ha divertido.
+
+--- ESTADO DE MAX ---
+Hambre:    [#####-----] 55/100
+Energia:   [######----] 65/100
+Felicidad: [#####-----] 55/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 4/20
+Monedas disponibles: 110
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: Max ha descansado.
+
+--- ESTADO DE MAX ---
+Hambre:    [######----] 60/100
+Energia:   [#########-] 90/100
+Felicidad: [#####-----] 50/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 5/20
+Monedas disponibles: 110
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: Max se siente querido.
+
+--- ESTADO DE MAX ---
+Hambre:    [######----] 65/100
+Energia:   [########--] 85/100
+Felicidad: [#####-----] 55/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 6/20
+Monedas disponibles: 110
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: 
+--- ESTADO DE ANA ---
+Nombre: Ana
+Monedas: 110
+
+--- ESTADO DE MAX ---
+Hambre:    [######----] 65/100
+Energia:   [########--] 85/100
+Felicidad: [#####-----] 55/100
+Salud:     [##########] 100/100
+
+--- ESTADO DE MAX ---
+Hambre:    [######----] 65/100
+Energia:   [########--] 85/100
+Felicidad: [#####-----] 55/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 6/20
+Monedas disponibles: 110
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: 
+--- HISTORIAL ---
+Turno 1: Trabajar
+Turno 2: Alimentar
+Turno 3: Jugar
+Turno 4: Dormir
+Turno 5: Acariciar
+
+--- ESTADO DE MAX ---
+Hambre:    [######----] 65/100
+Energia:   [########--] 85/100
+Felicidad: [#####-----] 55/100
+Salud:     [##########] 100/100
+
+--- CUIDADOS DE MAX ---
+Turno: 6/20
+Monedas disponibles: 110
+1. Trabajar (+30 monedas)
+2. Alimentar (20 monedas)
+3. Jugar (20 de energia)
+4. Dormir (+30 de energia)
+5. Curar (40 monedas)
+6. Acariciar (+10 de felicidad)
+7. Mostrar estado
+8. Mostrar historial
+9. Salir
+
+Selecciona una opcion: 
+=== FIN DE LA PARTIDA ===
+Hasta pronto, Ana!
+Turnos completados: 5
+Acciones realizadas: 5
+
+--- ESTADO DE ANA ---
+Nombre: Ana
+Monedas: 110
+
+--- ESTADO DE MAX ---
+Hambre:    [######----] 65/100
+Energia:   [########--] 85/100
+Felicidad: [#####-----] 55/100
+Salud:     [##########] 100/100
+
+--- HISTORIAL ---
+Turno 1: Trabajar
+Turno 2: Alimentar
+Turno 3: Jugar
+Turno 4: Dormir
+Turno 5: Acariciar
+
+Deseas jugar otra vez? (s/n): Gracias por jugar. Hasta pronto!
