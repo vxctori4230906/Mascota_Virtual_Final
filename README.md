@@ -68,7 +68,20 @@ Turno 3: Jugar
 Turno 4: Dormir
 Turno 5: Acariciar
 ```
+## Diagrama UML
 
+![Diagrama UML](diagrama_uml.png)
+
+## Las clases
+
+- Juego: controla el menú, los turnos y el historial.
+- Jugador: administra las monedas y los cuidados.
+- Mascota: controla sus atributos y su estado.
+
+## Relaciones
+
+- Agregación: entre Juego y Jugador.
+- Composición: entre Jugador y Mascota.
 
 
 ## Autor
