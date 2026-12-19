@@ -69,17 +69,7 @@ Turno 4: Dormir
 Turno 5: Acariciar
 ```
 
-## Diagrama UML
-![Diagrama UML](diagrama_uml.png)
 
-## Las clases
-- Juego: administra el menú, turnos, objetivo e historial.
-- Jugador: administra las monedas y las acciones de cuidado.
-- Mascota: controla sus indicadores y sus cambios.
-
-## Relaciones
-- Agregación Juego–Jugador: el jugador se crea afuera y se pasa al constructor; puede existir sin Juego.
-- Composición Jugador–Mascota: la mascota se crea dentro del constructor del jugador; en este diseño pertenece a él.
 
 ## Autor
 Victoria Castro
