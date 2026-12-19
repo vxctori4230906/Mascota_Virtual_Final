@@ -2,7 +2,9 @@
 ============================
        NUEVA PARTIDA
 ============================
-Escribe tu nombre: Nombre de tu mascota: 
+Escribe tu nombre: Ana
+Nombre de tu mascota: Max
+
 === BIENVENIDO A MASCOTA VIRTUAL ===
 Hola, Ana!
 Cuida a Max durante 20 turnos.
@@ -26,7 +28,8 @@ Monedas disponibles: 100
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: Max tiene buena salud.
+Selecciona una opcion: 5
+Max tiene buena salud.
 
 --- ESTADO DE MAX ---
 Hambre:    [#####-----] 50/100
@@ -47,7 +50,8 @@ Monedas disponibles: 100
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: Max no necesita descansar todavia.
+Selecciona una opcion: 4
+Max no necesita descansar todavia.
 
 --- ESTADO DE MAX ---
 Hambre:    [#####-----] 50/100
@@ -68,7 +72,8 @@ Monedas disponibles: 100
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: Opcion incorrecta. Intenta nuevamente.
+Selecciona una opcion: x
+Opcion incorrecta. Intenta nuevamente.
 
 --- ESTADO DE MAX ---
 Hambre:    [#####-----] 50/100
@@ -89,7 +94,8 @@ Monedas disponibles: 100
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: 
+Selecciona una opcion: 8
+
 --- HISTORIAL ---
 Todavia no realizaste ninguna accion.
 
@@ -112,7 +118,8 @@ Monedas disponibles: 100
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: Ana, has ganado 30 monedas.
+Selecciona una opcion: 1
+Ana, has ganado 30 monedas.
 
 --- ESTADO DE MAX ---
 Hambre:    [#####-----] 55/100
@@ -133,7 +140,8 @@ Monedas disponibles: 130
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: Max ha comido.
+Selecciona una opcion: 2
+Max ha comido.
 
 --- ESTADO DE MAX ---
 Hambre:    [####------] 40/100
@@ -154,7 +162,8 @@ Monedas disponibles: 110
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: Max se ha divertido.
+Selecciona una opcion: 3
+Max se ha divertido.
 
 --- ESTADO DE MAX ---
 Hambre:    [#####-----] 55/100
@@ -175,7 +184,8 @@ Monedas disponibles: 110
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: Max ha descansado.
+Selecciona una opcion: 4
+Max ha descansado.
 
 --- ESTADO DE MAX ---
 Hambre:    [######----] 60/100
@@ -196,7 +206,8 @@ Monedas disponibles: 110
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: Max se siente querido.
+Selecciona una opcion: 6
+Max se siente querido.
 
 --- ESTADO DE MAX ---
 Hambre:    [######----] 65/100
@@ -217,7 +228,8 @@ Monedas disponibles: 110
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: 
+Selecciona una opcion: 7
+
 --- ESTADO DE ANA ---
 Nombre: Ana
 Monedas: 110
@@ -247,7 +259,8 @@ Monedas disponibles: 110
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: 
+Selecciona una opcion: 8
+
 --- HISTORIAL ---
 Turno 1: Trabajar
 Turno 2: Alimentar
@@ -274,7 +287,8 @@ Monedas disponibles: 110
 8. Mostrar historial
 9. Salir
 
-Selecciona una opcion: 
+Selecciona una opcion: 9
+
 === FIN DE LA PARTIDA ===
 Hasta pronto, Ana!
 Turnos completados: 5
@@ -297,4 +311,5 @@ Turno 3: Jugar
 Turno 4: Dormir
 Turno 5: Acariciar
 
-Deseas jugar otra vez? (s/n): Gracias por jugar. Hasta pronto!
+Deseas jugar otra vez? (s/n): n
+Gracias por jugar. Hasta pronto!
